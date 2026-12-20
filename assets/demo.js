@@ -1,7 +1,11 @@
 const buttons=document.querySelectorAll('.switch button');
 const fields=['task','result','cause','cases','reason'].map(id=>document.getElementById(id));
 const scenarios=[fields.map(el=>el?.innerHTML),['【別の事例】研磨が4時間遅れた。6月18日の納期を守れる？','現状は6月19日納品の見込み（1日遅れ）','研磨機の復旧に4時間かかり、次の検査枠に<span class="end14">間に合わない。</span>','<tr><th>稼働時間の延長</th><td>6/18</td><td>研磨・検査<span class="end14">で残業</span></td></tr><tr class="best14"><th>生産計画の<span class="end14">組み換え</span></th><td>6/18</td><td>検査順を<span class="end14">入れ替え</span></td></tr><tr><th>代替設備の活用</th><td>6/19</td><td>別の研磨機<span class="end14">も満杯</span></td></tr>','納期に余裕のある注文と検査順を入れ替えれば、両方の納期を守れ<span class="end14">ます。</span>']];
-buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));fields.forEach((el,j)=>el.innerHTML=scenarios[i][j])});
+const comparison=document.querySelector('.compare14');
+buttons.forEach((b,i)=>b.onclick=()=>{
+ comparison.dataset.case=i===0?'before':'after';
+
+ buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));fields.forEach((el,j)=>el.innerHTML=scenarios[i][j])});
 
 const picks=Array.from(document.querySelectorAll('.viewer .pick button'));
 const modal=document.querySelector('#enlarge');

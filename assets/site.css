@@ -170,3 +170,27 @@ main span.end14{white-space:nowrap;color:inherit}
 @media(max-width:800px),(pointer:coarse){
  #enlarge .swipe14:not([hidden]){display:block;text-align:center;font-size:14px;padding:0 10px 6px}
 }
+
+/* Rev16: 受注前の対策比較に限定 */
+.compare14[data-case="before"] .after16,.compare14[data-case="after"] .before16{display:none}
+.compare14[data-case="before"] .panel{container-type:inline-size}
+.compare14[data-case="before"] table{table-layout:fixed}
+.compare14[data-case="before"] table :is(th,td){white-space:normal;padding:10px 4px;line-height:1.55}
+.compare14[data-case="before"] tr>:first-child{width:24%}
+.compare14[data-case="before"] tr>:nth-child(2){width:33%}
+.compare14[data-case="before"] tr>:nth-child(3){width:17%;white-space:nowrap}
+.compare14[data-case="before"] td small{display:block;color:#526379;margin-top:3px}
+.compare14[data-case="before"] .best14 :is(th,td:nth-child(3),td:last-child){color:var(--w);font-weight:bold}
+@container (max-width:470px){
+ .compare14[data-case="before"] :is(table,caption,tbody){display:block}
+ .compare14[data-case="before"] thead th{white-space:nowrap}
+ .compare14[data-case="before"] thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .compare14[data-case="before"] #cases tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding:12px 8px;gap:4px 6px;border-bottom:1px solid var(--l)}
+ .compare14[data-case="before"] #cases tr>*{width:auto;padding:0;border:0}
+ .compare14[data-case="before"] #cases th{grid-column:1;grid-row:1}
+ .compare14[data-case="before"] #cases td:nth-child(3){grid-column:2;grid-row:1;font-weight:bold}
+ .compare14[data-case="before"] #cases td:nth-child(3)::before{content:'納品 ';font-size:12px;font-weight:400}
+ .compare14[data-case="before"] #cases td:is(:nth-child(2),:last-child){grid-column:1/-1}
+ .compare14[data-case="before"] #cases td:last-child::before{content:'判定　'}
+ .compare14[data-case="before"] td small{display:block;margin:2px 0 0}
+}
