@@ -1,168 +1,398 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>納期AI｜納期をめぐる社内調整を、ゼロに｜ゆくひ合同会社</title>
-<meta name="description" content="納期AIは、納期回答から納期遅れの改善案まで、その場で決められる製造業向けの納期判断・生産調整AIです。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/nouki-illust.jpg">
-<link rel="canonical" href="https://yukuhi.jp/nouki-ai.html">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="nouki.css">
-</head>
-<body class="product">
-<a class="skip" href="#main">本文へスキップ</a>
-<header><div class="container head"><a class="brand" href="/">ゆくひ合同会社 <small> / 納期AI</small></a><nav class="topnav" aria-label="サイト内メニュー"><a href="/">会社案内</a><a class="active" href="nouki-ai.html" aria-current="page">納期AI</a><a href="new-business.html">新規事業支援</a><a class="button" href="#contact">無料デモ</a></nav></div></header>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>納期AI｜納期回答と生産調整｜ゆくひ合同会社</title>
+<meta name="description" content="特急注文を受けたときの納期や他の注文への影響を試算。画面例で現状分析と改善案を確認できます。オンライン無料デモは30分です。"><link rel="canonical" href="https://yukuhi.jp/nouki-ai.html"><meta property="og:title" content="納期AI｜納期回答と生産調整｜ゆくひ合同会社"><meta property="og:description" content="特急注文を受けたときの納期や他の注文への影響を試算。画面例で現状分析と改善案を確認できます。オンライン無料デモは30分です。"><meta property="og:type" content="website"><meta property="og:url" content="https://yukuhi.jp/nouki-ai.html"><meta property="og:image" content="https://yukuhi.jp/assets/factory.webp"><link rel="stylesheet" href="assets/site.css?v=14"></head>
+<body id="top"><header><a href="index.html" class="brand"><svg width="35" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#841d3a"/><path d="M2 20H34M5 25H31M10 30H26" stroke="white" stroke-width="2.4"/></svg>ゆくひ合同会社</a><button id="menu" aria-expanded="false" aria-controls="links">メニュー ☰</button><nav id="links"><a aria-current="page" href="nouki-ai.html">納期AI</a><a href="development.html">AI開発</a><a href="training.html">人材育成・事業開発</a><a href="company.html">会社案内</a><a class="btn contact" href="https://docs.google.com/forms/d/e/1FAIpQLScLbG5qD7wTBJntIeyR8NH2iJitugVgDQIYSMOuSAIQ6_lTxw/viewform" target="_blank" rel="noopener">お問い合わせ　↗</a></nav></header><main><section class="intro"><div class="wrap grid"><div><a class="crumb" href="index.html">←　トップ</a><div class="category">納期AI</div><h1>特急注文を受けたら、<br>ほかの納期は守れるか。</h1><p>多品種の製品をロットで生産する工場へ。受注残と設備の空きから納期を試算し、遅れの原因と対策を示します。</p><a class="btn contact" href="https://docs.google.com/forms/d/e/1FAIpQLScLbG5qD7wTBJntIeyR8NH2iJitugVgDQIYSMOuSAIQ6_lTxw/viewform" target="_blank" rel="noopener">無料デモを相談する　↗</a><div class="duration">オンライン・30分</div></div><div class="feature" id="features"><template id="preview-style"><style> :host{all:initial;display:block;position:relative;overflow:hidden;background:#f5f7fa;text-align:left;color:#13294b;font:14px/1.55 "IBM Plex Sans JP","Yu Gothic",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;border:0 solid #e2e8f0}
+.frame{width:1030px;position:absolute;left:0;top:0;transform-origin:top left;padding:23px;background:#f5f7fa}
+button{font:inherit;background:none;color:inherit}table{border-collapse:collapse;text-align:left}th{text-align:inherit}ol,ul{list-style:none}h2,h3,h4{font-size:inherit} .flex{display:flex}.inline-flex{display:inline-flex}.flex-wrap{flex-wrap:wrap}.grid{display:grid}.grid-cols-2{grid-template-columns:1fr 1fr}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.w-full{width:100%}.h-5{height:20px}.w-5{width:20px}.font-bold{font-weight:700}.font-semibold{font-weight:600}.font-medium{font-weight:500}.font-normal{font-weight:400}.border{border-width:1px}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.rounded{border-radius:4px}.rounded-lg{border-radius:8px}.rounded-xl{border-radius:12px}.rounded-md{border-radius:6px}.rounded-full{border-radius:100%}.overflow-hidden{overflow:hidden}.space-y-2>*+*{margin-top:8px}.space-y-3>*+*{margin-top:12px}.text-right{text-align:right}.text-left{text-align:left}.text-base{font-size:16px}.leading-tight{line-height:1.25}.list-none{list-style:none}.hidden{display:none}[class~="md:grid"]{display:grid}[class~="md:block"]{display:block}[class~="md:grid-cols-4"]{grid-template-columns:repeat(4,1fr)}[class~="md:grid-cols-2"]{grid-template-columns:1fr 1fr}[class*="grid-cols-["]{grid-template-columns:1fr 1fr 1fr 2fr 18px}[class~="md:gap-2"]{gap:8px}
+[class~="bg-[#1B3A5C]"]{background-color:#1B3A5C}[class~="bg-[#1b3656]"]{background-color:#1b3656}[class~="bg-[#f6f8fa]"]{background-color:#f6f8fa}[class~="bg-slate-50"]{background-color:#f8fafc}[class~="bg-slate-600"]{background-color:#475569}[class~="bg-white"]{background-color:white}[class~="border-[#dce3ea]"]{border-color:#dce3ea}[class~="border-[#e7ebf0]"]{border-color:#e7ebf0}[class~="border-slate-100"]{border-color:#f1f5f9}[class~="border-slate-200"]{border-color:#e2e8f0}[class~="border-slate-300"]{border-color:#cbd5e1}[class~="gap-1"]{gap:4.0px}[class~="gap-2"]{gap:8.0px}[class~="gap-3"]{gap:12.0px}[class~="gap-4"]{gap:16.0px}[class~="gap-x-2"]{column-gap:8.0px}[class~="gap-x-6"]{column-gap:24.0px}[class~="mb-1"]{margin-bottom:4.0px}[class~="mb-2"]{margin-bottom:8.0px}[class~="ml-0.5"]{margin-left:2.0px}[class~="ml-1"]{margin-left:4.0px}[class~="mr-1"]{margin-right:4.0px}[class~="mt-0.5"]{margin-top:2.0px}[class~="mt-1"]{margin-top:4.0px}[class~="mt-1.5"]{margin-top:6.0px}[class~="mt-2"]{margin-top:8.0px}[class~="mt-4"]{margin-top:16.0px}[class~="mx-2"]{margin-left:8.0px;margin-right:8.0px}[class~="p-3"]{padding:12.0px}[class~="p-4"]{padding:16.0px}[class~="pb-2"]{padding-bottom:8.0px}[class~="pt-3"]{padding-top:12.0px}[class~="px-2"]{padding-left:8.0px;padding-right:8.0px}[class~="px-3"]{padding-left:12.0px;padding-right:12.0px}[class~="px-4"]{padding-left:16.0px;padding-right:16.0px}[class~="py-1"]{padding-top:4.0px;padding-bottom:4.0px}[class~="py-1.5"]{padding-top:6.0px;padding-bottom:6.0px}[class~="py-2"]{padding-top:8.0px;padding-bottom:8.0px}[class~="py-2.5"]{padding-top:10.0px;padding-bottom:10.0px}[class~="py-3"]{padding-top:12.0px;padding-bottom:12.0px}[class~="text-[#1B3A5C]"]{color:#1B3A5C}[class~="text-[#1b3656]"]{color:#1b3656}[class~="text-[#1e3a5f]"]{color:#1e3a5f}[class~="text-[#20344b]"]{color:#20344b}[class~="text-[#667587]"]{color:#667587}[class~="text-[#9aa7b5]"]{color:#9aa7b5}[class~="text-[10.5px]"]{font-size:10.5px}[class~="text-[11px]"]{font-size:11px}[class~="text-[12.5px]"]{font-size:12.5px}[class~="text-[12px]"]{font-size:12px}[class~="text-[13px]"]{font-size:13px}[class~="text-[14px]"]{font-size:14px}[class~="text-[15px]"]{font-size:15px}[class~="text-[22px]"]{font-size:22px}[class~="text-orange-700"]{color:#c2410c}[class~="text-red-700"]{color:#b91c1c}[class~="text-slate-400"]{color:#94a3b8}[class~="text-slate-500"]{color:#64748b}[class~="text-slate-700"]{color:#334155}[class~="text-slate-900"]{color:#0f172a}[class~="text-white"]{color:white}
+.delivery-page,
+.delivery-ui {
+  --delivery-nav: #1b3a5c;
+  --delivery-blue: #2563eb;
+  --delivery-green: #16a34a;
+  --delivery-orange: #c2410c;
+  --delivery-line: #e5e7eb;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #111827;
+}
+.delivery-page { max-width: 1420px; margin: 0 auto; background: #f5f6f8; }
+.delivery-page > * + * { margin-top: 14px; }
+.delivery-ui button, .delivery-ui input, .delivery-ui select, .delivery-ui textarea { font-family: inherit; font-variant-numeric: tabular-nums; }
+.delivery-ui h2 { font-size: 24px; font-weight: 700; line-height: 1.4; letter-spacing: .01em; color: #0f172a; }
+.delivery-ui h3 { font-size: 14px; font-weight: 600; line-height: 1.5; color: #111827; }
+.delivery-ui button { font-size: 12px; font-weight: 600; line-height: 1.5; }
+.delivery-ui button:focus-visible, .delivery-ui summary:focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }
+.delivery-ui .text-xs { font-size: 12px; line-height: 1.6; }
+.delivery-ui .text-sm { font-size: 13px; line-height: 1.6; }
+.delivery-result > * + * { margin-top: 14px; }
+.delivery-conditions, .delivery-summary, .delivery-candidate, .delivery-detail-card, .delivery-calculation, .delivery-form {
+  border: 1px solid var(--delivery-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 1px rgba(15,23,42,.025);
+}
+.delivery-conditions { overflow: hidden; }
+.delivery-conditions dl { gap: 0; }
+.delivery-conditions dl > div { min-width: 0; padding: 13px 16px; border-right: 1px solid #eef0f3; min-height: 76px; }
+.delivery-conditions dl > div:last-child { border-right: 0; }
+.delivery-conditions dt { font-size: 11px !important; color: #6b7280; line-height: 1.5; }
+.delivery-conditions dd { font-size: 15px; font-weight: 700; line-height: 1.5; margin-top: 3px; }
+.delivery-conditions > p { padding: 0 16px 13px; }
+.delivery-summary-row { display: grid; grid-template-columns: minmax(0,1.55fr) minmax(0,1.15fr); gap: 10px; }
+.delivery-summary, .delivery-candidate { padding: 10px; min-width: 0; }
+.delivery-summary h3, .delivery-candidate h3 { margin-bottom: 8px; }
+.delivery-candidate h3 { color: #1d4ed8; }
+.delivery-rule-box { position: relative; padding: 16px; border: 1px solid #d1fae5; border-radius: 9px; background: linear-gradient(90deg,#f0fdf4,#f8fffa); }
+.delivery-summary.is-late .delivery-rule-box { background: linear-gradient(90deg,#fff7ed,#fffbf5); border-color: #fed7aa; }
+.delivery-summary.is-invalid .delivery-rule-box { background: #fef2f2; border-color: #fecaca; }
+.delivery-status { display: table; margin: 0 0 10px auto; border: 1px solid #86efac; border-radius: 999px; background: #fff; padding: 6px 13px; color: var(--delivery-green); font-size: 12px; font-weight: 600; line-height: 1.5; }
+.delivery-summary.is-late .delivery-status { border-color: #fdba74; color: var(--delivery-orange); }
+.delivery-summary.is-invalid .delivery-status { border-color: #fca5a5; color: #b91c1c; }
+.delivery-date { font-size: 38px; font-weight: 700; line-height: 1.2; letter-spacing: .01em; margin: 4px 0; overflow-wrap: anywhere; }
+.delivery-gap { font-size: 22px; font-weight: 700; line-height: 1.3; margin-top: 11px; color: var(--delivery-green); }
+.delivery-summary.is-late .delivery-gap { font-size: 28px; color: var(--delivery-orange); }
+.delivery-rule-box > .text-sm { margin-top: 12px; font-size: 12px; }
+.delivery-rule-box > .text-xs { margin-top: 5px; color: #64748b; }
+.delivery-candidate-body { display: flex; flex-direction: column; gap: 12px; min-height: calc(100% - 29px); }
+.delivery-candidate h3 { color: #1d4ed8; }
+.delivery-response-date { border: 1px solid #dbeafe; background: linear-gradient(135deg,#eff6ff,#f8faff); border-radius: 9px; padding: 16px 17px; }
+.delivery-response-date-label { color: #64748b; font-size: 11px; font-weight: 600; }
+.delivery-response-date-value { margin: 4px 0 0; color: #1d4ed8; font-size: 32px; font-weight: 700; line-height: 1.25; letter-spacing: .01em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.delivery-response-date.is-unset .delivery-response-date-value, .delivery-response-date.is-invalid .delivery-response-date-value { color: #475569; }
+.delivery-response-rule-note { margin: 8px 0 0; color: #64748b; font-size: 11px; }
+.delivery-response-date-note { margin: 8px 0 0; color: #64748b; font-size: 11px; font-weight: 600; }
+.delivery-response-date-reference { margin: 4px 0 0; color: #94a3b8; font-size: 11px; }
+.delivery-candidate-status { color: #64748b; font-size: 11px; font-weight: 600; }
+.delivery-confidence { flex: 0 0 auto; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; padding: 3px 8px; color: #475569; font-size: 10px; font-weight: 600; }
+.delivery-confidence.is-high { border-color: #86efac; color: #15803d; }
+.delivery-confidence.is-medium { border-color: #fde68a; color: #a16207; }
+.delivery-confidence.is-low { border-color: #cbd5e1; color: #64748b; }
 
-<main id="main">
-<section class="hero">
-  <div class="herocopy">
-    <p class="lockup"><b>納期AI</b><span>製造業のための納期判断・生産調整AI</span></p>
-    <h1>納期をめぐる<br>社内調整を、<br><span>ゼロに。</span></h1>
-    <p>納期回答から、遅れたときの改善案まで。<br>現場に確認せず、その場で決められます。</p>
-    <div class="herobtns">
-      <a class="button" href="#contact">無料デモを申し込む　→</a>
-      <a class="button outline" href="#features">実際の画面を見る</a>
-    </div>
-  </div>
-  <div class="heroimage" role="img" aria-label="納期AIの画面を案内する担当者のイラスト"></div>
-</section>
+.delivery-advisor-supplement { border: 1px solid #e5e7eb; border-radius: 9px; background: #fafbfc; padding: 12px 14px; }
+.delivery-advisor-supplement-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #64748b; font-size: 11px; font-weight: 600; }
+.delivery-advisor-loading, .delivery-advisor-empty, .delivery-advisor-error { display: flex; min-height: 60px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; color: #475569; font-size: 12px; line-height: 1.6; }
+.delivery-advisor-loading { flex-direction: row; align-items: center; }
+.delivery-advisor-loading span { width: 16px; height: 16px; border: 2px solid #ddd6fe; border-top-color: #7c3aed; border-radius: 999px; animation: spin 1s linear infinite; }
+.delivery-advisor-error { border: 1px solid #fecaca; border-radius: 8px; background: #fef2f2; padding: 10px 12px; color: #991b1b; }
+.delivery-advisor-error p { font-size: 11px; line-height: 1.6; }
+.delivery-advisor-basis { margin-top: 10px; color: #7c3aed; font-size: 13px; font-weight: 700; }
 
-<section class="section">
-  <div class="container">
-    <h2 class="ctr">納期のたびに、調整していませんか？</h2>
-    <div class="ba">
-      <article><span class="tag">これまで</span><h3>現場確認後に回答</h3><p>顧客を待たせる</p></article>
-      <article><span class="tag">これまで</span><h3>回答後に現場で調整</h3><p>現場の負担が増える</p></article>
-      <article class="after"><span class="tag">納期AIなら</span><h3>社内調整なしで即回答</h3><p>遅れる場合の対策まで</p></article>
-    </div>
-  </div>
-</section>
+.delivery-advisor-reason { margin-top: 4px; max-height: 4.8em; overflow-y: auto; color: #334155 !important; font-size: 12px !important; line-height: 1.6 !important; }
+.delivery-advisor-evidence { margin-top: 10px; border-top: 1px solid #dbeafe; padding-top: 8px; }
+.delivery-advisor-evidence summary { cursor: pointer; color: #1d4ed8; font-size: 11px; font-weight: 600; }
+.delivery-advisor-evidence dl { margin-top: 8px; display: grid; gap: 7px; }
+.delivery-advisor-evidence dl > div { border-left: 3px solid #bfdbfe; padding-left: 9px; }
+.delivery-advisor-evidence dt { color: #475569; font-size: 11px; font-weight: 600; }
+.delivery-advisor-evidence dd, .delivery-advisor-evidence > p { color: #64748b; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.delivery-detail-card { padding: 14px 16px; }
+.delivery-detail-card > div:first-child h3 { font-size: 13px; }
+.delivery-detail-card .text-2xl { font-size: 18px; line-height: 1.4; }
+.delivery-detail-card .text-amber-700 { color: var(--delivery-orange); }
+.delivery-detail-card > p { font-size: 12px; line-height: 1.6; }
+.delivery-detail-card button { color: var(--delivery-blue); min-height: 32px; }
+.delivery-detail-card > button { color: #111827; font-size: 15px; min-height: 24px; }
+.delivery-detail-card > button > span { font-size: 12px; color: #6b7280; }
+.delivery-ui #delivery-processes { border-top: 1px solid #f1f5f9; padding-top: 16px; margin-top: 14px; }
+.delivery-ui #delivery-processes > div:first-child { border-color: var(--delivery-line); background: #fff; color: #13294B; border-radius: 8px; }
+.delivery-ui #delivery-processes > div:first-child strong { font-size: 12px; font-weight: 600; line-height: 1.5; }
+.delivery-ui #delivery-processes > div:first-child p { font-size: 13px; line-height: 1.6; }
+.delivery-ui #delivery-processes > div:first-child p:last-child { font-size: 12px; }
+.delivery-ui [aria-label="工程フロー"] { gap: 8px; padding: 2px 0 8px; }
+.delivery-ui [aria-label="工程フロー"] li { padding: 10px 12px; border-radius: 8px; min-width: 136px; text-align: center; }
+.delivery-ui [aria-label="工程フロー"] p { font-size: 13px; line-height: 1.55; }
+.delivery-ui [aria-label="工程フロー"] p:first-child { font-size: 11px; }
+.delivery-ui [aria-label="工程フロー"] p:nth-child(2) { font-size: 14px; font-weight: 600; }
+.delivery-ui [aria-label="工程フロー"] p:last-child { font-size: 13px; }
+.delivery-ui #delivery-process-details { margin-top: 2px; }
+.delivery-ui #delivery-process-details table { font-size: 13px; line-height: 1.55; }
+.delivery-ui #delivery-process-details th { font-size: 13px; font-weight: 600; }
+.delivery-ui #delivery-process-details td { font-size: 13px; }
+.delivery-ui #delivery-process-details td:first-child { font-weight: 600; }
+.delivery-ui #order-delay-details table { font-size: 13px; line-height: 1.55; }
+.delivery-ui #order-delay-details th { font-size: 12px; font-weight: 600; }
+.delivery-ui table { font-size: 13px; line-height: 1.55; }
+.delivery-ui th { font-weight: 600; color: #64748b; background: #f8fafc; }
+.delivery-ui td, .delivery-ui th { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; }
+.delivery-calculation { padding: 14px 16px; }
+.delivery-calculation summary { font-size: 15px; font-weight: 600; line-height: 1.6; color: #111827; }
+.delivery-calculation[open] ul { border-top: 1px solid #f1f5f9; padding-top: 16px; }
+.delivery-calculation li { font-size: 13px; line-height: 1.7; }
+.delivery-customer-response { font-size: 14px; line-height: 1.7; }
+.delivery-form { max-width: 1180px; margin: 0 auto; overflow: hidden; }
+.delivery-form header { padding: 20px 22px 16px; border-color: #eef2f7; }
+.delivery-form header p { font-size: 12px; line-height: 1.6; color: #64748b; margin-top: 5px; }
+.delivery-form form { padding: 20px 22px 0; }
+.delivery-form form > .grid { gap: 16px; }
+.delivery-ui.delivery-form label { font-size: 12px; font-weight: 600; color: #334155; line-height: 1.6; }
+.delivery-form input, .delivery-form select, .delivery-form textarea { margin-top: 7px; height: 42px; border: 1px solid #cbd5e1; border-radius: 8px; padding: 0 12px; font-size: 12px; font-weight: 400; color: #0f172a; background: #fff; line-height: 1.6; }
+.delivery-form input:focus, .delivery-form select:focus, .delivery-form textarea:focus { outline: none; border-color: #60a5fa; box-shadow: 0 0 0 3px rgba(37,99,235,.08); }
+.delivery-form textarea { min-height: 70px; padding: 11px 12px; resize: vertical; }
+.delivery-form .delivery-help { display: block; margin-top: 6px; font-size: 12px; line-height: 1.6; font-weight: 400; color: #475569; }
+.delivery-form details { padding: 12px 0; border-top: 1px solid #eef2f7; font-size: 12px; }
+.delivery-form summary { font-size: 13px; font-weight: 600; color: #334155; }
+.delivery-form form > div:last-child { margin: 0 -22px; padding: 12px 22px; background: #f8fafc; border-top: 1px solid var(--delivery-line); }
+.delivery-form button { min-height: 42px; min-width: 190px; padding: 11px 16px; border: 1px solid var(--delivery-nav); border-radius: 8px; background: var(--delivery-nav); font-size: 12px; font-weight: 600; }
+.delivery-advisor-open-panel { align-self: flex-start; margin-top: 2px; border: 0; background: transparent; padding: 0; color: var(--delivery-blue); font-size: 11px; font-weight: 600; }
+.delivery-advisor-open-panel:hover { text-decoration: underline; }
 
-<section class="section tint" id="features">
-  <div class="container">
-    <h2 class="ctr">調整がなくなる、3つの機能</h2>
-    <p class="lead-c">実際の製品画面です（クリックで拡大）。</p>
 
-    <article class="feat">
-      <div class="fhead"><span class="fnum">01</span><h3>即納期回答</h3><p>対応可能日を計算し、判断根拠を確認できます。</p></div>
-      <figure>
-        <a class="zoom" href="assets/scr-inquiry-lg.jpg" data-cap="即納期回答：希望納期に対する遅れ見込みと、AIによる理由の説明">
-          <img src="assets/scr-inquiry.jpg" width="1600" height="518" alt="納期回答の画面。希望納期に3日遅れる見込みと、その理由をAIが説明している" loading="lazy" decoding="async">
-          <span class="zhint" aria-hidden="true">拡大</span>
-        </a>
-      </figure>
-    </article>
+.delivery-accordion { border: 1px solid var(--delivery-line); border-radius: 12px; background: #fff; box-shadow: 0 1px 1px rgba(15,23,42,.025); overflow: hidden; }
+.delivery-accordion-header { width: 100%; border: 0; background: #fff; padding: 14px 16px; display: flex; align-items: center; gap: 10px; text-align: left; font-size: 15px; font-weight: 600; color: #111827; }
+.delivery-accordion-header:hover { background: #fafbfc; }
+.delivery-accordion-chev { margin-left: auto; color: #94a3b8; }
+.delivery-accordion-body { border-top: 1px solid #f1f5f9; padding: 16px; font-size: 12px; line-height: 1.7; color: #334155; }
+.delivery-accordion-body > p + p { margin-top: 8px; }
+.delivery-accel-status { font-weight: 600; color: #9a3412; font-size: 12px; }
+.delivery-accel-note { margin-top: 6px; color: #64748b; font-size: 11px; }
+.delivery-accel-block { margin-top: 10px; border-top: 1px solid #e5e7eb; padding-top: 10px; }
+.delivery-accel-block h4 { color: #334155; font-size: 12px; font-weight: 600; }
+.delivery-accel-block ul { margin-top: 8px; display: grid; gap: 6px; list-style: none; padding: 0; }
+.delivery-accel-block li { border-radius: 7px; background: #fff; border: 1px solid #e5e7eb; padding: 8px 9px; color: #334155; font-size: 12px; line-height: 1.55; }
+.delivery-accel-block li div { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.delivery-accel-block li div span { border-radius: 999px; background: #fef3c7; padding: 2px 7px; color: #92400e; font-size: 10px; font-weight: 600; }
+.delivery-accel-block li p { margin-top: 3px; color: #64748b; }
+.delivery-accel-risks li { border-color: #fed7aa; background: #fff7ed; color: #9a3412; }
+.delivery-reply-box { background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 9px; padding: 14px; line-height: 1.8; font-size: 13px; color: #334155; }
+.delivery-reply-actions { margin-top: 10px; }
+.delivery-reply-actions button { border: 1px solid var(--delivery-line); background: #fff; color: #374151; padding: 8px 13px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+.delivery-reply-actions button:hover { background: #f8fafc; }
+.delivery-reply-empty { color: #64748b; }
 
-    <article class="feat">
-      <div class="fhead"><span class="fnum">02</span><h3>納期遅れの改善案</h3><p>原因を特定し、改善案を試算・比較。他の受注への影響も確認できます。</p></div>
-      <div class="pair">
-        <figure>
-          <figcaption><b>現状分析</b>詰まっている設備を特定</figcaption>
-          <a class="zoom" href="assets/scr-analysis-lg.jpg" data-cap="現状分析：納期遅延している受注と、ボトルネック候補の設備">
-            <img src="assets/scr-analysis.jpg" width="1600" height="642" alt="現状分析の画面。納期遅延1件、ボトルネック候補は研削設備Bの精密研削" loading="lazy" decoding="async">
-            <span class="zhint" aria-hidden="true">拡大</span>
-          </a>
-        </figure>
-        <figure>
-          <figcaption><b>改善案</b>遅延1件→0件、他の受注に影響なし</figcaption>
-          <a class="zoom" href="assets/scr-improve-lg.jpg" data-cap="改善案：納期遅延が1件から0件に。他受注の新規遅延・遅延悪化は0件">
-            <img src="assets/scr-improve.jpg" width="1600" height="547" alt="改善案の画面。納期遅延が1件から0件になり、他受注への影響は新規遅延0件・遅延悪化0件" loading="lazy" decoding="async">
-            <span class="zhint" aria-hidden="true">拡大</span>
-          </a>
-        </figure>
-      </div>
-    </article>
 
-    <article class="feat">
-      <div class="fhead"><span class="fnum">03</span><h3>計画・理由の共有</h3><p>設備負荷と生産計画を見える化し、関係者の確認・調整を減らします。</p></div>
-      <figure>
-        <a class="zoom" href="assets/scr-gantt-lg.jpg" data-cap="生産計画：設備ごとの受注の割り付け（黄色は納期問い合わせの仮置き）">
-          <img src="assets/scr-gantt.jpg" width="1600" height="867" alt="生産計画のガントチャート。設備ごとに受注の割り付けが表示されている" loading="lazy" decoding="async">
-          <span class="zhint" aria-hidden="true">拡大</span>
-        </a>
-      </figure>
-    </article>
-    <p class="note">※ 画面は合成データ</p>
-  </div>
-</section>
+.delivery-confirm-card { border: 1px solid var(--delivery-line); border-radius: 12px; background: #fff; box-shadow: 0 1px 1px rgba(15,23,42,.025); padding: 14px 16px; }
+.delivery-confirm-summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.delivery-confirm-candidate { color: #64748b; font-size: 12px; }
+.delivery-confirm-candidate strong { color: #0f172a; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; margin-left: 6px; }
+.delivery-confirm-sub { margin-top: 3px; color: #64748b; font-size: 11px; }
+.delivery-confirm-summary button { border: 1px solid var(--delivery-nav); background: var(--delivery-nav); color: #fff; padding: 10px 15px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+.delivery-confirm-summary button:disabled { opacity: .45; cursor: not-allowed; }
+.delivery-confirm-expand { margin-top: 14px; padding-top: 14px; border-top: 1px solid #e5e7eb; }
+.delivery-confirm-question { margin-bottom: 12px; color: #0f172a; font-size: 13px; font-weight: 600; }
+.delivery-confirm-list { display: grid; grid-template-columns: 92px 1fr; gap: 7px 14px; font-size: 12px; color: #64748b; }
+.delivery-confirm-list dd { color: #0f172a; font-weight: 600; font-variant-numeric: tabular-nums; margin: 0; }
+.delivery-confirm-disclaimer { margin-top: 12px; color: #94a3b8; font-size: 11px; }
+.delivery-confirm-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.delivery-confirm-actions button { border: 1px solid var(--delivery-line); background: #fff; color: #374151; padding: 9px 13px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+.delivery-confirm-actions button:last-child { border-color: var(--delivery-nav); background: var(--delivery-nav); color: #fff; }
+.delivery-confirm-success { color: #166534; font-size: 13px; font-weight: 600; }
 
-<section class="section" id="how">
-  <div class="container">
-    <h2 class="ctr">計画はエンジン、説明はAI</h2>
-    <p class="lead-c">日付はエンジンが計算。同じ条件なら同じ答えです。</p>
-    <ol class="flow4">
-      <li><strong>データをつなぐ</strong><span>受注・工程・設備・進捗</span></li>
-      <li class="em"><strong>エンジンが計算</strong><span>計画と改善案</span></li>
-      <li><strong>AIが説明</strong><span>理由と影響</span></li>
-      <li><strong>人は例外だけ判断</strong><span>通常案件はそのまま</span></li>
-    </ol>
-  </div>
-</section>
 
-<section class="section tint">
-  <div class="container">
-    <h2 class="ctr">導入の流れ</h2>
-    <p class="lead-c">今のExcel・システムのまま始められます。</p>
-    <ol class="steps"><li>無料相談</li><li>現場確認</li><li>デモ・検証</li><li>導入</li></ol>
-  </div>
-</section>
+.delivery-ai-panel-overlay { position: fixed; inset: 0; background: rgba(15,23,42,.2); z-index: 40; }
+.delivery-ai-panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(35vw, 480px); min-width: 320px; max-width: 100vw; background: #fff; border-left: 1px solid #cbd5e1; box-shadow: -12px 0 28px rgba(15,23,42,.1); z-index: 50; display: flex; flex-direction: column; }
+.delivery-ai-panel-head { padding: 18px 20px 14px; border-bottom: 1px solid #e5e7eb; }
+.delivery-ai-panel-title { display: flex; align-items: center; justify-content: space-between; }
+.delivery-ai-panel-title h3 { margin: 0; font-size: 18px; }
+.delivery-ai-panel-title button { border: 0; background: transparent; font-size: 22px; line-height: 1; color: #334155; }
+.delivery-ai-panel-help { margin-top: 6px; font-size: 12px; color: #64748b; }
+.delivery-ai-panel-body { padding: 16px 20px; }
+.delivery-ai-panel-context { font-size: 12px; font-weight: 600; color: #0f172a; }
+.delivery-ai-panel-note { margin-top: 10px; font-size: 12px; line-height: 1.7; color: #64748b; }
+@media (max-width:900px) { .delivery-ai-panel { width: 86vw; min-width: 0; } }
 
-<section class="section">
-  <div class="container">
-    <h2 class="ctr">よくあるご質問</h2>
-    <div class="faq">
-      <details><summary>生産管理システムがなくても使えますか？</summary><p>はい。受注・工程・設備のExcelから始められます。</p></details>
-      <details><summary>費用はどのくらいですか？</summary><p>範囲とデータの状態に応じて、個別にお見積もりします。</p></details>
-    </div>
-  </div>
-</section>
+@media (max-width:1100px) { .delivery-summary-row { grid-template-columns: 1fr; } }
+@media (max-width:640px) { .delivery-form form, .delivery-form header { padding-left: 16px; padding-right: 16px; } .delivery-form form > div:last-child { margin-left: -16px; margin-right: -16px; padding: 12px 16px; } .delivery-form button { width: 100%; } .delivery-date { font-size: 34px; } .delivery-conditions dl > div { padding: 12px; } }
 
-<section class="cta" id="contact">
-  <div class="container">
-    <div><h2>まずは実際の画面をご覧ください。</h2><p>無料デモ・30分のオンライン相談を受付中。</p></div>
-    <div class="ctabtns">
-      <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLScLbG5qD7wTBJntIeyR8NH2iJitugVgDQIYSMOuSAIQ6_lTxw/viewform" target="_blank" rel="noopener">無料デモ・個別相談　↗<span class="sr">（新しいタブで開きます）</span></a>
-      <a class="button ghost" href="nouki-ai-flyer.pdf" target="_blank" rel="noopener">チラシを見る（PDF）<span class="sr">（新しいタブで開きます）</span></a>
-    </div>
-  </div>
-</section>
-</main>
 
-<footer><div class="container"><span>© ゆくひ合同会社</span><div><a href="/">会社案内</a><a href="nouki-ai.html">納期AI</a><a href="new-business.html">新規事業支援</a></div></div></footer>
+.delivery-result { --answer-navy: #13294B; --answer-link: #1F6FD1; --answer-muted: #4A5568; --answer-line: #DDE3EC; color: var(--answer-navy); font-size: 14px; }
+.delivery-result > * + * { margin-top: 20px; }
+.delivery-answer-head h2, .delivery-result .delivery-ai-head h3 { color: var(--answer-navy); }
+.delivery-answer-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.delivery-result .delivery-answer-head h2 { margin-right: 6px; font-size: 26px; }
+.delivery-chip { border-radius: 999px; background: #E8EDF5; padding: 6px 15px; font-size: 16px; font-weight: 600; }
+.delivery-chip span { margin-right: 6px; font-weight: 500; color: var(--answer-muted); }
+.delivery-result .delivery-edit-conditions { margin-left: auto; font-size: 14px; color: var(--answer-link); }
+.delivery-edit-conditions:hover, .delivery-result .delivery-advisor-open-panel:hover { text-decoration: underline; }
+.delivery-answer-notes { margin-top: 6px; white-space: pre-wrap; font-size: 13px; color: var(--answer-muted); }
+.delivery-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; border: 1px solid; border-radius: 12px; padding: 12px 20px; font-size: 16px; font-weight: 500; }
+.delivery-verdict.is-ok { border-color: #BFE5CD; background: #E8F6EE; }
+.delivery-verdict.is-attention { border-color: #F5CFA0; background: #FFF3E6; }
+.delivery-verdict-mark { display: inline-flex; width: 24px; height: 24px; align-items: center; justify-content: center; border-radius: 999px; color: #fff; font-size: 14px; font-weight: 700; }
+.delivery-verdict strong { font-size: 19px; font-weight: 700; }
+.delivery-verdict.is-ok strong { color: #15703F; }
+.delivery-verdict.is-ok .delivery-verdict-mark { background: #15703F; }
+.delivery-verdict.is-attention strong, .delivery-verdict-gap { color: #B4540A; }
+.delivery-verdict.is-attention .delivery-verdict-mark { background: #B4540A; }
+.delivery-verdict-gap { margin-left: auto; font-size: 17px; font-weight: 700; }
+.delivery-risks { border: 1px solid var(--answer-line); border-radius: 12px; background: #fff; padding: 12px 20px; font-size: 14px; }
+.delivery-answer-card { border: 1px solid var(--answer-line); border-radius: 14px; background: #fff; padding: 28px 32px 8px; }
+.delivery-answer-label { font-size: 16px; font-weight: 700; color: var(--answer-muted); }
+.delivery-answer-date { margin-top: 6px; font-size: 54px; font-weight: 700; line-height: 1.1; color: #13294B; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.delivery-answer-date-note { margin-top: 6px; font-size: 14px; color: var(--answer-muted); }
+.delivery-timeline-wrap { margin-top: 24px; border-top: 1px solid #E6EBF2; overflow-x: auto; }
+.delivery-timeline { display: flex; min-width: 680px; align-items: center; padding: 44px 64px 78px; }
+.delivery-timeline-point { position: relative; flex: none; width: 16px; height: 16px; border: 3px solid #8795AD; border-radius: 50%; background: #fff; }
+.delivery-timeline-point.is-answer { width: 24px; height: 24px; border: 0; background: #13294B; box-shadow: 0 0 0 4px #DCE6F5; }
+.delivery-timeline-text { position: absolute; top: 28px; left: 50%; transform: translateX(-50%); text-align: center; white-space: nowrap; }
+.delivery-timeline-point.is-answer .delivery-timeline-text { top: 34px; }
+.delivery-timeline-name { display: block; font-size: 14px; font-weight: 500; color: var(--answer-muted); }
+.delivery-timeline-date { display: block; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.delivery-timeline-point.is-answer .delivery-timeline-name { font-weight: 700; color: #13294B; }
+.delivery-timeline-point.is-answer .delivery-timeline-date { font-size: 22px; font-weight: 700; }
+.delivery-timeline-gap { position: relative; flex: 1; height: 3px; background: #C5CEDC; }
+.delivery-timeline-gap span { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 14px; color: var(--answer-muted); }
+.delivery-result .delivery-ai { display: flex; gap: 16px; align-items: flex-start; border: 1px solid var(--answer-line); border-radius: 14px; background: #fff; padding: 20px 24px; }
+.delivery-ai-badge { display: flex; flex: none; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 10px; background: #13294B; color: #fff; font-size: 15px; font-weight: 700; }
+.delivery-ai-body { min-width: 0; flex: 1; }
+.delivery-ai-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.delivery-result .delivery-ai-head h3 { font-size: 18px; font-weight: 700; }
+.delivery-ai-confidence { font-size: 13px; color: var(--answer-muted); }
+.delivery-result .delivery-ai-reason { margin-top: 6px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 15px; line-height: 1.7; color: #13294B; }
+.delivery-ai-message { margin-top: 6px; font-size: 15px; }
+.delivery-ai-links { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 20px; margin-top: 10px; }
+.delivery-result .delivery-advisor-evidence { margin: 0; flex: 1 1 100%; order: 2; border: 0; padding: 0; }
+.delivery-result .delivery-advisor-evidence:not([open]) { flex: 0 0 auto; order: 0; }
+.delivery-result .delivery-advisor-evidence summary, .delivery-result .delivery-advisor-open-panel { margin: 0; font-size: 14px; font-weight: 600; color: var(--answer-link); }
+.delivery-advisor-evidence-reason { margin-top: 8px; font-size: 14px; line-height: 1.7; }
+.delivery-result .delivery-advisor-evidence dl > div { border-left-color: var(--answer-line); }
+.delivery-result .delivery-advisor-evidence dt { font-size: 13px; color: #13294B; }
+.delivery-result .delivery-advisor-evidence dd { font-size: 13px; color: var(--answer-muted); }
+.delivery-result .delivery-detail-card, .delivery-result .delivery-calculation { border-color: var(--answer-line); box-shadow: none; }
+.delivery-result .delivery-calculation summary { color: #13294B; }
+.delivery-result .delivery-detail-card button { color: var(--answer-link); }
+.delivery-result .delivery-detail-card > button { color: #13294B; }
+.delivery-result .delivery-detail-card > button > span { color: var(--answer-muted); }
+.delivery-result .delivery-calculation li { font-size: 14px; line-height: 1.7; }
+.delivery-improve > section { border-color: var(--answer-line); }
+.delivery-improve button.bg-blue-600 { border-color: #13294B; background: #13294B; }
+.delivery-improve > section > button > span:first-child { color: #13294B; }
+.delivery-improve > section > button > span:nth-child(2) { font-size: 14px; font-weight: 600; color: var(--answer-link); }
+.delivery-improve.is-quiet > section { background: #F4F6FA; }
+.delivery-improve.is-quiet > section > button { padding-top: 8px; padding-bottom: 8px; }
+.delivery-improve.is-quiet > section > button > span:first-child { font-size: 14px; }
+@media (max-width:640px) { .delivery-answer-card { padding: 20px 16px 4px; } .delivery-answer-date { font-size: 42px; } .delivery-result .delivery-edit-conditions, .delivery-verdict-gap { margin-left: 0; } }
 
-<dialog id="lightbox" aria-labelledby="lbcap">
-  <div class="lbbar"><p id="lbcap"></p><button type="button" class="lbclose" aria-label="拡大表示を閉じる">×</button></div>
-  <div class="lbbody"><img id="lbimg" src="" alt=""></div>
-  <p class="lbhint">横にスクロールして確認できます</p>
-</dialog>
 
-<script>
-(function () {
-  var dlg = document.getElementById('lightbox');
-  if (!dlg || typeof dlg.showModal !== 'function') return; // 非対応ブラウザは画像を新しいページで表示
-  var img = document.getElementById('lbimg'), cap = document.getElementById('lbcap'), opener = null;
-  document.querySelectorAll('a.zoom').forEach(function (a) {
-    a.setAttribute('role', 'button');
-    a.setAttribute('aria-label', (a.dataset.cap || '画面') + '（拡大表示）');
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      opener = a;
-      var thumb = a.querySelector('img');
-      img.src = a.getAttribute('href');
-      img.alt = thumb ? thumb.alt : '';
-      cap.textContent = a.dataset.cap || '';
-      dlg.showModal();
-      dlg.querySelector('.lbbody').scrollLeft = 0;
-    });
-    a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); a.click(); } });
-  });
-  dlg.querySelector('.lbclose').addEventListener('click', function () { dlg.close(); });
-  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener('close', function () { img.removeAttribute('src'); if (opener) opener.focus(); });
-})();
-</script>
-</body>
-</html>
+.delivery-result { --v13-navy: #1b3656; --v13-ink: #20344b; --v13-muted: #667587; --v13-line: #dce3ea; --v13-warn: #852c48; --v13-green: #23744f; --v13-link: #255e94; color: var(--v13-ink); font-size: 14px; line-height: 1.55; }
+.delivery-result > * + * { margin-top: 16px; }
+.delivery-result .delivery-answer-head { gap: 10px 22px; }
+.delivery-result .delivery-answer-head h2 { margin: 0; font-size: 23px; letter-spacing: .02em; color: var(--v13-ink); }
+.delivery-answer-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 14px; }
+.delivery-answer-meta > span + span, .delivery-answer-meta > strong + span { border-left: 1px solid var(--v13-line); padding-left: 14px; }
+.delivery-answer-meta strong { font-size: 15px; }
+.delivery-meta-label { margin-right: 6px; color: var(--v13-muted); font-size: 12px; }
+.delivery-answer-actions { margin-left: auto; display: flex; gap: 8px; }
+.delivery-result .delivery-answer-actions .delivery-edit-conditions { margin: 0; border: 1px solid var(--v13-line); border-radius: 6px; background: #fff; padding: 7px 14px; font-size: 13px; font-weight: 600; color: var(--v13-navy); }
+.delivery-result .delivery-answer-actions .delivery-edit-conditions:hover { background: #f6f8fa; text-decoration: none; }
+.delivery-answer-panel { border: 1px solid var(--v13-line); border-radius: 9px; background: #fff; padding: 20px 24px; }
+.delivery-answer-top { display: flex; align-items: baseline; justify-content: flex-start; gap: 8px 28px; flex-wrap: wrap; }
+.delivery-result .delivery-verdict { border: 0; border-radius: 0; background: transparent; padding: 0; gap: 8px 10px; font-size: 14px; color: var(--v13-muted); }
+.delivery-result .delivery-verdict.is-ok, .delivery-result .delivery-verdict.is-attention { background: transparent; }
+.delivery-result .delivery-verdict-mark { width: 22px; height: 22px; font-size: 13px; }
+.delivery-result .delivery-verdict strong { font-size: 17px; }
+.delivery-result .delivery-verdict.is-ok strong { color: var(--v13-green); }
+.delivery-result .delivery-verdict.is-ok .delivery-verdict-mark { background: var(--v13-green); }
+.delivery-result .delivery-verdict.is-attention strong, .delivery-result .delivery-verdict-gap { color: var(--v13-warn); }
+.delivery-result .delivery-verdict.is-attention .delivery-verdict-mark { background: var(--v13-warn); }
+.delivery-result .delivery-verdict-gap { margin-left: 0; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+.delivery-result .delivery-answer-card { border: 0; border-radius: 0; background: transparent; padding: 0; text-align: left; }
+.delivery-result .delivery-answer-label { font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--v13-muted); }
+.delivery-result .delivery-answer-date { margin-top: 0; font-size: 24px; font-weight: 750; letter-spacing: -.02em; line-height: 1.2; color: var(--v13-navy); }
+.delivery-result .delivery-answer-date-note { margin-top: 2px; font-size: 12px; color: var(--v13-muted); }
+.delivery-result .delivery-risks { margin-top: 12px; border-color: #ecd5dc; border-radius: 7px; background: #fbf4f6; padding: 9px 14px; font-size: 13px; color: var(--v13-warn); }
+.delivery-result .delivery-timeline-wrap { margin-top: 6px; border-top: 0; }
+.delivery-result .delivery-timeline { min-width: 620px; padding: 34px max(9%, 60px) 56px; }
+.delivery-result .delivery-timeline-point { width: 12px; height: 12px; border: 2px solid #8a9bad; }
+.delivery-result .delivery-timeline-point.is-answer { width: 16px; height: 16px; background: var(--v13-navy); box-shadow: 0 0 0 4px #dfe7f1; }
+.delivery-result .delivery-timeline-text, .delivery-result .delivery-timeline-point.is-answer .delivery-timeline-text { top: 22px; }
+.delivery-result .delivery-timeline-name { font-size: 12px; font-weight: 500; color: var(--v13-muted); }
+.delivery-result .delivery-timeline-date { font-size: 16px; font-weight: 700; color: var(--v13-ink); }
+.delivery-result .delivery-timeline-point.is-answer .delivery-timeline-name { font-weight: 700; color: var(--v13-navy); }
+.delivery-result .delivery-timeline-point.is-answer .delivery-timeline-date { font-size: 16px; color: var(--v13-navy); }
+.delivery-result .delivery-timeline-gap { height: 2px; background: #c7d2df; }
+.delivery-result .delivery-timeline-gap span { bottom: 8px; font-size: 11px; color: var(--v13-muted); }
+.delivery-answer-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; border-top: 1px solid var(--v13-line); padding-top: 12px; }
+.delivery-answer-ship { font-size: 12px; color: var(--v13-muted); }
+.delivery-answer-ai-status { font-size: 12px; color: var(--v13-muted); }
+.delivery-result .delivery-link { border: 0; background: transparent; padding: 4px 0; font-size: 13px; font-weight: 600; color: var(--v13-link); }
+.delivery-result .delivery-link:hover, .delivery-jump:hover { text-decoration: underline; }
+.delivery-result .delivery-jump { margin-left: auto; border: 0; background: transparent; padding: 4px 0; font-size: 13px; font-weight: 700; color: var(--v13-navy); }
+.delivery-ai-detail { margin: 0 0 12px; }
+.delivery-result .delivery-ai-detail .delivery-ai { border-color: var(--v13-line); border-radius: 7px; background: #f8fafc; padding: 14px 16px; }
+.delivery-result .delivery-ai-detail .delivery-ai-head h3 { font-size: 15px; }
+.delivery-result .delivery-ai-detail .delivery-ai-reason { font-size: 14px; -webkit-line-clamp: unset; display: block; }
+.delivery-details-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+.delivery-details-row > .delivery-process-card.is-open { grid-column: 1 / -1; }
+.delivery-result .delivery-details-row > * { margin: 0; border: 1px solid var(--v13-line); border-radius: 7px; background: #fff; box-shadow: none; padding: 10px 15px; }
+.delivery-result .delivery-fold { display: flex; width: 100%; align-items: center; justify-content: space-between; border: 0; background: transparent; padding: 2px 0; font-size: 14px; font-weight: 600; color: var(--v13-ink); text-align: left; }
+.delivery-result .delivery-detail-card > .delivery-fold { color: var(--v13-ink); font-size: 14px; }
+.delivery-result .delivery-fold > span { color: var(--v13-muted); font-size: 13px; }
+.delivery-result .delivery-calculation summary { font-size: 14px; color: var(--v13-ink); }
+.delivery-result .delivery-calculation li { font-size: 13px; }
+.delivery-result #delivery-processes { border-top: 1px solid var(--v13-line); padding-top: 12px; margin-top: 10px; }
+.delivery-gantt-top { display: flex; justify-content: flex-end; margin-bottom: 4px; }
+.delivery-gantt-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 10px; font-size: 12px; color: var(--v13-muted); }
+.delivery-gantt-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.delivery-gantt-swatch { display: inline-block; width: 12px; height: 9px; border-radius: 2px; }
+.delivery-gantt-swatch.is-rest { background: #edf0f4; border: 1px solid #dfe4ea; }
+.delivery-gantt-due-swatch { display: inline-block; width: 12px; border-top: 2px dashed var(--v13-warn); }
+.delivery-gantt-scroll { overflow-x: auto; border: 1px solid var(--v13-line); border-radius: 6px; }
+.delivery-gantt-grid { display: grid; grid-template-columns: 174px 1fr; min-width: 760px; }
+.delivery-gantt-label { display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid var(--v13-line); border-right: 1px solid var(--v13-line); padding: 8px 13px; font-size: 13px; }
+.delivery-gantt-label small { color: var(--v13-muted); font-size: 11px; }
+.delivery-gantt-head { background: #f6f8fa; font-size: 12px; color: var(--v13-muted); }
+.delivery-gantt-axis { position: relative; height: 46px; background: #f6f8fa; border-bottom: 1px solid var(--v13-line); }
+.delivery-gantt-axis span { position: absolute; top: 8px; font-size: 11px; color: var(--v13-muted); white-space: nowrap; transform: translateX(2px); }
+.delivery-gantt-axis .delivery-gantt-due-label { top: 25px; font-size: 10px; font-weight: 600; color: var(--v13-warn); transform: translateX(-50%); }
+.delivery-gantt-track { position: relative; border-bottom: 1px solid var(--v13-line); background-image: linear-gradient(to right, transparent calc(100% - 1px), #e9edf2 calc(100% - 1px)); }
+.delivery-gantt-rest { position: absolute; top: 0; bottom: 0; background: #edf0f4; pointer-events: none; }
+.delivery-gantt-due { position: absolute; top: 0; bottom: 0; z-index: 2; border-left: 2px dashed var(--v13-warn); pointer-events: none; }
+.delivery-result .delivery-gantt-bar { position: absolute; z-index: 3; min-width: 3px; border: 0; border-radius: 3px; padding: 0; background: transparent; }
+.delivery-gantt-seg { position: absolute; top: 0; bottom: 0; border-radius: 3px; box-shadow: 0 0 0 1px #fff8; }
+
+.delivery-result .delivery-gantt-bar.is-split::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dotted #8a9bb0; }
+.delivery-result .delivery-gantt-bar:hover, .delivery-result .delivery-gantt-bar:focus-visible, .delivery-result .delivery-gantt-bar.is-selected { z-index: 4; outline: 2px solid var(--v13-navy); outline-offset: 1px; filter: brightness(1.1); }
+.delivery-gantt-selected { min-height: 26px; padding-top: 8px; font-size: 12px; color: var(--v13-muted); }
+.delivery-gantt-empty { font-size: 13px; color: var(--v13-warn); }
+
+.delivery-process-incomplete { margin: 4px 0 10px; padding: 10px 12px; border: 1px solid #ecd5dc; border-radius: 7px; background: #fbf4f6; color: var(--v13-warn); font-size: 13px; }
+.delivery-process-incomplete ul { margin: 6px 0; padding-left: 18px; list-style: disc; }
+.delivery-process-incomplete span { color: var(--v13-warn); opacity: .85; font-size: 12px; }
+.delivery-process-incomplete-tag { margin-left: 6px; color: var(--v13-warn); font-size: 12px; font-weight: 600; }
+.delivery-process-bottleneck { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 6px 0 4px; font-size: 13px; }
+.delivery-process-bottleneck strong { font-size: 12px; color: var(--v13-muted); }
+.delivery-process-bottleneck span { flex-basis: 100%; font-size: 12px; color: var(--v13-muted); }
+.delivery-result .delivery-improve { scroll-margin-top: 16px; }
+@media (max-width:650px) {
+  .delivery-answer-panel { padding: 16px; }
+  .delivery-answer-actions { margin-left: 0; }
+  .delivery-result .delivery-answer-card { text-align: left; }
+  .delivery-result .delivery-answer-date { font-size: 22px; }
+  .delivery-details-row { display: block; }
+  .delivery-details-row > * + * { margin-top: 6px !important; }
+  .delivery-result .delivery-jump { margin-left: 0; }
+}
+.delivery-result .delivery-calculation summary { display: flex; align-items: center; justify-content: space-between; list-style: none; }
+.delivery-result .delivery-calculation summary::-webkit-details-marker { display: none; }
+.delivery-result .delivery-calculation summary::after { content: '＋'; color: var(--v13-muted); font-size: 13px; font-weight: 400; }
+.delivery-result .delivery-calculation[open] summary::after { content: '−'; }
+
+ .frame>section{margin-top:0}.delivery-gantt{background:white;padding:16px}.delivery-answer-head{background:white;padding:14px;border-radius:10px}</style></template><template id="page0"><div class="frame delivery-ui" inert><div class="delivery-ui delivery-result"><div><section aria-label="案件条件" class="delivery-answer-head"><h2>納期回答</h2><div class="delivery-answer-meta"><strong>P-002</strong><span>200個</span><span><span class="delivery-meta-label">希望納期</span>2026/12/22</span><span><span class="delivery-meta-label">加工開始</span>2026/12/10</span><span>通常配置</span></div><div class="delivery-answer-actions"><button type="button" class="delivery-edit-conditions">条件を変更</button><button type="button" class="delivery-edit-conditions">ガントチャートを確認</button></div></section></div><section class="delivery-answer-panel" aria-label="納期の判定と回答日"><div class="delivery-answer-top"><div aria-label="判定" class="delivery-verdict is-attention"><span class="delivery-verdict-mark" aria-hidden="true">!</span><strong>納期未達</strong></div><div class="delivery-answer-card" aria-label="顧客への回答日"><p class="delivery-answer-date"><span class="delivery-answer-label">回答日：</span>2026/12/24</p></div><span class="delivery-verdict-gap">＋2日</span></div><div class="delivery-timeline-wrap"><ol class="delivery-timeline" aria-label="日付タイムライン"><li class="delivery-timeline-point"><span class="delivery-timeline-text"><span class="delivery-timeline-name">希望納期</span><span class="delivery-timeline-date">2026/12/22</span></span></li><li class="delivery-timeline-gap"><span>完成が1日遅れ</span></li><li class="delivery-timeline-point"><span class="delivery-timeline-text"><span class="delivery-timeline-name">完成予定</span><span class="delivery-timeline-date">2026/12/23</span></span></li><li class="delivery-timeline-gap"><span>検査・出荷 +1日</span></li><li class="delivery-timeline-point is-answer"><span class="delivery-timeline-text"><span class="delivery-timeline-name">AI回答日</span><span class="delivery-timeline-date">2026/12/24</span></span></li></ol></div><div class="delivery-answer-foot"><span class="delivery-answer-ship">出荷予定 2026/12/23</span><button type="button" class="delivery-link" aria-controls="delivery-ai-detail">AI判断の根拠 ›</button><button type="button" class="delivery-jump">納期改善へ <span aria-hidden="true">↓</span></button></div></section></div></div></template><template id="page1"><div class="frame delivery-ui" inert><section id="region-A" aria-label="領域A 現状分析" class="mt-4 overflow-hidden rounded-xl border-2 border-slate-300 bg-white"><header class="flex flex-wrap items-center gap-2 px-3 py-2 text-white bg-slate-600"><span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-white text-[11px] font-bold text-slate-900">A</span><h3 class="text-[14px] font-semibold">現状分析</h3><span class="text-[11px] opacity-90">登録済みの生産条件で計算</span></header><div class="p-3"><div aria-label="現状診断" class="mt-2 space-y-3"><section aria-label="生産計画の状況"><div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-[13px] font-semibold text-[#1e3a5f]"><span class="mr-1 text-slate-400">①</span>生産計画の状況</h4></div><dl class="mt-1 grid grid-cols-2 gap-2 md:grid-cols-4"><div class="rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5"><dt class="text-[11px] text-slate-500">納期遅延</dt><dd class="text-base font-bold text-red-700">1<small class="ml-0.5 text-[11px] font-medium text-slate-500">件</small></dd></div><div class="rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5"><dt class="text-[11px] text-slate-500">遅延日数の合計</dt><dd class="text-base font-bold text-red-700">2<small class="ml-0.5 text-[11px] font-medium text-slate-500">日</small></dd></div><div class="rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5"><dt class="text-[11px] text-slate-500">設備稼働率</dt><dd class="text-base font-bold text-slate-900">82%</dd></div><div class="rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5"><dt class="text-[11px] text-slate-500">ボトルネック候補</dt><dd class="text-base font-bold text-red-700">1<small class="ml-0.5 text-[11px] font-medium text-slate-500">か所</small></dd></div></dl></section><section aria-label="納期遅延している受注"><div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-[13px] font-semibold text-[#1e3a5f]"><span class="mr-1 text-slate-400">②</span>納期遅延している受注</h4></div><div class="mt-1"><div class="overflow-x-auto rounded border border-slate-200 "><table class="w-full min-w-[560px] text-left text-[12.5px]"><thead class="bg-slate-50 text-[11px] text-slate-500"><tr><th class="px-2 py-1 font-semibold">受注ID</th><th class="px-2 py-1 font-semibold">品番</th><th class="px-2 py-1 font-semibold">希望納期</th><th class="px-2 py-1 font-semibold">納品可能日</th><th class="px-2 py-1 font-semibold">遅延</th><th class="px-2 py-1 font-semibold">最長工程待ち</th></tr></thead><tbody><tr class="border-t border-slate-100"><td class="px-2 py-1 font-semibold text-slate-900">問い合わせ</td><td class="px-2 py-1">P-002</td><td class="px-2 py-1">2026/12/22</td><td class="px-2 py-1">2026/12/24</td><td class="px-2 py-1 font-bold text-red-700">+2日</td><td class="px-2 py-1">9日</td></tr></tbody></table></div></div></section><section aria-label="設備・工程のボトルネック候補"><div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-[13px] font-semibold text-[#1e3a5f]"><span class="mr-1 text-slate-400">③</span>設備・工程のボトルネック候補</h4><div role="radiogroup" aria-label="工程待ちの閾値" class="inline-flex max-w-full overflow-x-auto rounded-lg border border-slate-300 bg-white"><button type="button" role="radio" aria-checked="true" class="whitespace-nowrap border-r border-slate-300 px-2 py-1 text-[11px] last:border-r-0 bg-[#1B3A5C] font-bold text-white">5日以上</button><button type="button" role="radio" class="whitespace-nowrap border-r border-slate-300 px-2 py-1 text-[11px] last:border-r-0 bg-white text-[#1B3A5C]">10日以上</button><button type="button" role="radio" class="whitespace-nowrap border-r border-slate-300 px-2 py-1 text-[11px] last:border-r-0 bg-white text-[#1B3A5C]">15日以上</button></div></div><div class="mt-1 overflow-hidden rounded border border-slate-200"><div aria-hidden="true" class="hidden grid-cols-[1fr_1fr_1fr_2fr_18px] gap-2 bg-slate-50 px-2 py-1 text-[11px] font-semibold text-slate-500 md:grid"><span>設備</span><span>工程</span><span>最長工程待ち</span><span>関連受注</span><span></span></div><details class="group border-t border-slate-100 first:border-t-0"><summary class="grid cursor-pointer list-none grid-cols-2 items-center gap-1 px-2 py-1.5 text-[12.5px] text-slate-700 hover:bg-slate-50 md:grid-cols-[1fr_1fr_1fr_2fr_18px] md:gap-2 [&amp;::-webkit-details-marker]:hidden"><span class="font-semibold text-slate-900">研磨機 B</span><span class="font-semibold text-slate-900">研磨</span><span class="font-bold text-orange-700">9日</span><span class="col-span-2 md:col-span-1">問い合わせ / P-002</span><span aria-hidden="true" class="hidden text-right text-slate-400 transition-transform group-open:rotate-90 md:block">›</span></summary><div class="mx-2 mb-2 overflow-x-auto rounded border border-slate-200 bg-white"><table class="w-full min-w-[420px] text-left text-[12px]"><thead class="bg-slate-50 text-[11px] text-slate-500"><tr><th class="px-2 py-1 font-semibold">受注ID</th><th class="px-2 py-1 font-semibold">品番</th><th class="px-2 py-1 font-semibold">設備・号台</th><th class="px-2 py-1 font-semibold">工程待ち</th><th class="px-2 py-1 font-semibold">待ち期間</th><th class="px-2 py-1 font-semibold">判定</th></tr></thead><tbody><tr class="border-t border-slate-100"><td class="px-2 py-1 font-semibold">問い合わせ<span class="ml-1 text-[10.5px] font-normal text-red-700">（納期遅れ）</span></td><td class="px-2 py-1">P-002</td><td class="px-2 py-1">研磨機 B 1号台</td><td class="px-2 py-1 font-bold text-orange-700">9日</td><td class="px-2 py-1">2026/12/12〜2026/12/20</td><td class="px-2 py-1">負荷集中<span class="text-[10.5px] text-slate-500">（先に使用: #12）</span></td></tr></tbody></table></div></details></div></section><section aria-label="その他の診断結果"><div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-[13px] font-semibold text-[#1e3a5f]"><span class="mr-1 text-slate-400">④</span>その他の診断結果</h4></div><div class="mt-1 grid gap-2 md:grid-cols-2"><div class="rounded-lg border border-slate-200 bg-white px-3 py-2"><div class="flex flex-wrap items-baseline justify-between gap-2"><span class="text-[12.5px] font-semibold text-slate-900">製品待ちによる設備の空き</span><span class="text-[13px] font-bold text-slate-500">該当なし</span></div></div><div class="rounded-lg border border-slate-200 bg-white px-3 py-2"><div class="flex flex-wrap items-baseline justify-between gap-2"><span class="text-[12.5px] font-semibold text-slate-900">納期月別の設備負荷150%以上</span><span class="text-[13px] font-bold text-slate-500">該当なし</span></div><p class="mt-0.5 text-[11px] text-slate-500">納期月基準</p></div></div></section></div></div></section></div></template><template id="page2"><div class="frame delivery-ui" inert><section id="region-B" aria-label="領域B 現行ルール内の改善" class="mt-4 rounded-lg border border-[#dce3ea] bg-white"><header class="flex flex-wrap items-center gap-2 border-b border-[#dce3ea] px-4 py-2.5"><span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#1b3656] text-[11px] font-bold text-white">B</span><h3 class="text-[15px] font-bold text-[#1b3656]">現行ルール内の改善</h3></header><div class="p-4"><div aria-label="改善結果" class="space-y-3 text-[#20344b]"><p aria-label="表示中の案" class="text-[12px] text-[#667587]">計算上の代表案：<span class="text-[#20344b]">代替設備の活用</span></p><div aria-label="改善前後の比較" class="grid gap-3 md:grid-cols-2"><div class="rounded-md border border-[#dce3ea] px-4 py-3"><h4 class="text-[13px] font-semibold text-[#1b3656]">対象案件</h4><div class="mt-1.5 grid grid-cols-2 gap-4"><div class="min-w-0"><p class="text-[12px] text-[#667587]">納品可能日</p><p class="mt-0.5 flex flex-wrap items-baseline gap-x-2 tabular-nums"><span class="text-[14px] text-[#667587]">2026/12/24</span><span aria-label="から" class="text-[#9aa7b5]">→</span><b class="text-[22px] leading-tight text-[#1b3656]">2026/12/22</b></p></div><div class="min-w-0"><p class="text-[12px] text-[#667587]">納期遅れ</p><p class="mt-0.5 flex flex-wrap items-baseline gap-x-2 tabular-nums"><span class="text-[14px] text-[#667587]">2日</span><span aria-label="から" class="text-[#9aa7b5]">→</span><b class="text-[22px] leading-tight text-[#1b3656]">0日</b></p></div></div></div><div class="rounded-md border border-[#dce3ea] px-4 py-3"><h4 class="text-[13px] font-semibold text-[#1b3656]">計画全体（納期 2026/12/1 〜 2026/12/31）</h4><div class="mt-1.5 grid grid-cols-2 gap-4"><div class="min-w-0"><p class="text-[12px] text-[#667587]">総遅延日数</p><p class="mt-0.5 flex flex-wrap items-baseline gap-x-2 tabular-nums"><span class="text-[14px] text-[#667587]">2日</span><span aria-label="から" class="text-[#9aa7b5]">→</span><b class="text-[22px] leading-tight text-[#1b3656]">0日</b></p></div><div class="min-w-0"><p class="text-[12px] text-[#667587]">遅延件数</p><p class="mt-0.5 flex flex-wrap items-baseline gap-x-2 tabular-nums"><span class="text-[14px] text-[#667587]">1件</span><span aria-label="から" class="text-[#9aa7b5]">→</span><b class="text-[22px] leading-tight text-[#1b3656]">0件</b></p></div></div></div></div><p aria-label="他受注への影響" class="text-[13px] text-[#667587]">他受注への影響　新規遅延 0件　遅延悪化 0件</p><p aria-label="改善方針" class="flex flex-wrap items-baseline gap-x-6 border-t border-[#dce3ea] pt-3"><span class="text-[13px] font-semibold">改善方針</span><span class="text-[15px] font-semibold text-[#1b3656]">代替設備の活用</span></p><div><h4 class="mb-1 text-[13px] font-semibold">変更内容</h4><div class="overflow-x-auto"><table aria-label="変更内容" class="w-full text-[12.5px] tabular-nums text-[#20344b]"><thead><tr><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">対象案件</th><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">工程</th><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">変更前</th><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">変更後</th></tr></thead><tbody><tr><td class="border-t border-[#e7ebf0] px-2 py-1.5 align-top ">P-002</td><td class="border-t border-[#e7ebf0] px-2 py-1.5 align-top whitespace-nowrap">研磨</td><td class="border-t border-[#e7ebf0] px-2 py-1.5 align-top whitespace-nowrap">研磨機 B</td><td class="border-t border-[#e7ebf0] px-2 py-1.5 align-top whitespace-nowrap">研磨機 A</td></tr></tbody></table></div></div><div><details class="border-t border-[#dce3ea] py-1"><summary class="cursor-pointer py-1.5 text-[13px] font-semibold text-[#1b3656]">変更の詳細</summary><div class="space-y-2 pb-2"></div></details><details class="border-t border-[#dce3ea] py-1"><summary class="cursor-pointer py-1.5 text-[13px] font-semibold text-[#1b3656]">試算詳細（評価指標・安全条件）</summary><div class="space-y-2 pb-2"><div class="overflow-x-auto"><table aria-label="評価指標・安全条件" class="w-full text-[12.5px] tabular-nums text-[#20344b]"><thead><tr><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">指標</th><th scope="col" class="whitespace-nowrap bg-[#f6f8fa] px-2 py-1.5 text-left text-[11px] font-semibold text-[#667587]">結果</th></tr></thead><tbody></tbody></table></div></div></details></div></div></div></section></div></template><template id="page3"><style>
+:host{container-type:inline-size;background:white}
+.frame.plan{position:relative;width:100%;padding:3cqw;background:#fff;color:#122f49;font:500 clamp(11px,2.85cqw,18px)/1.5 "Yu Gothic Medium",sans-serif}
+.plan header,.plan .head{display:flex;align-items:center;justify-content:space-between;gap:4px;font-weight:700}
+.plan header{padding-bottom:2.4cqw;border-bottom:1px solid #ccd7e2}
+.plan .head{margin:3cqw 0 1cqw}.plan .head b{color:#972348}.plan .after b{color:#006855}
+.plan .line{display:grid;grid-template-columns:19% 81%;align-items:center;min-height:clamp(21px,5.4cqw,42px);border-bottom:1px solid #edf1f4}
+.plan .axis,.plan .days{display:grid;grid-template-columns:repeat(15,1fr);align-items:center;text-align:center;position:relative;height:100%;isolation:isolate}
+.plan .axis{font:600 clamp(9px,2.45cqw,16px)/1.7 Arial;color:#465971}
+.plan .axis .due{background:#8d2342;color:white;border-radius:2px}
+.plan .days{background:linear-gradient(to right,#dee6ed 1px,transparent 1px) 0 0/6.6666667% 100%}
+.plan .days:before{content:"";position:absolute;inset:0 0 0 86.66667%;border-left:1.5px dashed #983452;background:#fff0f244;z-index:-1}
+.plan .days i,.plan .days span{grid-row:1;display:block;border-radius:3px;background:#234f79;height:clamp(11px,3cqw,24px);margin:0 1px}
+.plan .after i{background:#007760}
+.plan .days span{height:auto;background:repeating-linear-gradient(135deg,#ffe9bc 0 4px,#fff1d4 4px 8px);color:#714006;font-size:clamp(10px,2.55cqw,16px);font-weight:bold}
+.plan .days .late{background:#982348}
+.plan .line>strong{font-weight:600;white-space:nowrap;font-size:clamp(10px,2.55cqw,17px)}
+.plan .after{border-top:1px solid #bccdda;margin-top:2cqw}
+</style><div class="frame plan"><header><span>部品200個</span><span>希望納期　12/22</span></header><div class="before"><div class="head">変更前　研磨機Bを使用<b>12/24 納品</b></div><div class="line"><strong>12月</strong><div class="axis"><span class="">10</span><span class="">11</span><span class="">12</span><span class="">13</span><span class="">14</span><span class="">15</span><span class="">16</span><span class="">17</span><span class="">18</span><span class="">19</span><span class="">20</span><span class="">21</span><span class="due">22</span><span class="">23</span><span class="">24</span></div></div><div class="line"><strong>切削</strong><div class="days"><i class="" style="grid-column:1/3"></i></div></div><div class="line"><strong>研磨 B</strong><div class="days"><span style="grid-column:3/12">待ち 9日</span><i class="" style="grid-column:12/14"></i></div></div><div class="line"><strong>洗浄</strong><div class="days"><i class="" style="grid-column:13/14"></i></div></div><div class="line"><strong>検査</strong><div class="days"><i class="late" style="grid-column:14/15"></i></div></div><div class="line"><strong>納品</strong><div class="days"><i class="late" style="grid-column:15/16"></i></div></div></div><div class="after"><div class="head">変更後　研磨機Aを使用<b>12/22 納品</b></div><div class="line"><strong>12月</strong><div class="axis"><span class="">10</span><span class="">11</span><span class="">12</span><span class="">13</span><span class="">14</span><span class="">15</span><span class="">16</span><span class="">17</span><span class="">18</span><span class="">19</span><span class="">20</span><span class="">21</span><span class="due">22</span><span class="">23</span><span class="">24</span></div></div><div class="line"><strong>切削</strong><div class="days"><i class="" style="grid-column:1/3"></i></div></div><div class="line"><strong>研磨 A</strong><div class="days"><span style="grid-column:3/8">待ち 5日</span><i class="" style="grid-column:8/10"></i></div></div><div class="line"><strong>洗浄</strong><div class="days"><i class="" style="grid-column:9/10"></i></div></div><div class="line"><strong>検査</strong><div class="days"><i class="" style="grid-column:12/13"></i></div></div><div class="line"><strong>納品</strong><div class="days"><i class="" style="grid-column:13/14"></i></div></div></div></div></template><div class="viewer"><div class="pick" role="group" aria-label="画面例を選択"><button aria-pressed="false" data-caption="研磨機Bを使う計画では、希望日の12月22日から2日遅れます。">納期回答</button><button aria-pressed="false" data-caption="研磨機Bはほかの注文で埋まっており、切削後に9日間の待ち時間が発生します。">現状分析</button><button aria-pressed="false" data-caption="研磨機Aを使うと、ほかの注文に新たな遅れを出さずに12月22日に納品できます。">改善案</button><button aria-pressed="true" data-caption="研磨の待ち時間が9日から5日に短縮。納品は12月24日から希望日の22日に早まります。">ガント図</button></div><button class="shot" aria-label="画面例を拡大"><span id="sample" aria-hidden="true"></span></button><p class="description" aria-live="polite">研磨の待ち時間が9日から5日に短縮。納品は12月24日から希望日の22日に早ま<span class="end14">ります。</span></p><div class="shotnote"><small>説明用の試算例（変更後の工程日は仮定）</small><button class="expand">拡大する</button></div></div><dialog id="enlarge" aria-labelledby="shot-title"><div class="bar9"><strong id="shot-title">画面例</strong><button>閉じる ×</button></div><div class="scroll9" tabindex="0"><div id="largeSample"></div></div></dialog></div></div></section><section class="group" id="how"><div class="wrap grid"><div><div class="tag">活用場面</div><h2>生産計画があっても、<br>生産調整は人に<br>頼っていませんか。</h2><p>特急注文、設備トラブル、納期変更。<br>生産管理システムを導入していても、日々の調整は経験豊富な担当者に委ねられ<span class="end14">ています。</span></p></div><div class="list"><article><h3>受注前に、追加の注文を仮置き</h3><p>品番・数量・希望日を指定。既存の注文を含めて、どの工程で時間が足りないかを確認<span class="end14">します。</span></p></article><article><h3>受注後に、挽回策を比較</h3><p>工程の遅れに合わせて、稼働時間の延長、順序の変更、代替設備の利用を試算します。</p></article><article><h3>営業と現場で、回答を共有</h3><p>計算エンジンが日程を算出し、AIが理由や影響を説明。最終的な納期は担当者が決めます。</p></article></div></div></section><section class="compare14"><div class="wrap grid"><div><div class="tag">対策比較</div><h2>納期を守る方法は、<br>一つではありません。</h2><p>複数の対策を試算し、納品日や残業、ほかの注文への影響を比較<span class="end14">できます。</span></p></div><div class="panel"><div class="switch" role="group" aria-label="判断する場面"><button aria-pressed="true">受注前｜特急注文</button><button aria-pressed="false">受注後｜工程の遅れ</button></div>
+<div aria-live="polite"><h3 id="task">200個を12月22日までに納められる？</h3>
+<div class="finding"><b id="result">現状は12月24日納品の見込み（<span class="end14">2日遅れ）</span></b><div id="cause">研磨機Bが別の注文で埋まり、切削後の待ち時間が9<span class="end14">日間に。</span></div></div>
+<table><caption>対策ごとの試算</caption><thead><tr><th>対策</th><th><span class="end14">納品日</span></th><th>追加作業・影響</th></tr></thead><tbody id="cases"><tr><th>稼働時間の延長</th><td>12/22</td><td>残業が計8時間</td></tr><tr><th>生産計画の<span class="end14">組み換え</span></th><td>12/22</td><td>別の注文が<span class="end14">1日遅延</span></td></tr><tr class="best14"><th>代替設備の活用</th><td>12/22</td><td>段取り替えが1回</td></tr></tbody></table>
+<p id="reason">研磨機Aに振り替えると、待ち時間は9日から5日に。残業やほかの注文の遅れを避け、12月22日に納品できる見込み<span class="end14">です。</span></p></div><small>説明用の架空データによる比較例です。</small></div></div></section>
+<div class="wrap note14"><h2>現場の判断を、<wbr>AIに引き継いでいく。</h2><p>設備の優先順位、残業の上限、注文の優先度。<br>工場ごとに異なる判断基準を反映し、現場に合ったAIへと育てていきます。</p><strong>生産管理担当者は、<wbr>現場の知識を活かして<wbr>AIを育てる人へ。</strong></div>
+<section class="group" id="flow"><div class="wrap grid"><div><div class="tag">導入の流れ</div><h2>まずは一つのラインで、<br>過去の回答と比べます。</h2></div><div class="list"><article><h3>01　無料デモ・相談（オンライン30分）</h3><p>サンプル画面で、納期の試算から改善案の比較までをご紹介します。現在の回答方法や困っている場面をお聞かせ<span class="end14">ください。</span></p></article><article><h3>02　現場の条件を確認</h3><p>お使いのExcelや生産管理システムをもとに、工程順、標準時間、設備の稼働予定、受注残を確認<span class="end14">します。</span></p></article><article><h3>03　検証・導入</h3><p>過去の注文で試算し、実際の回答と違った理由を確認します。対象ラインと連携範囲を決め、費用と運用方法をご提案します。</p></article></div></div></section><section class="wrap faq"><h2>導入前のご質問</h2>
+<details><summary>生産計画を作成していない工場でも使え<span class="end14">ますか？</span></summary><p>代表的な製品の加工工程、標準時間、設備の稼働条件、受注状況を整理するところから始められ<span class="end14">ます。</span></p></details>
+<details><summary>生産スケジューラーとの違いは何<span class="end14">ですか？</span></summary><p>納期AIは、特急注文への回答や工程の遅れへの対応など、日々の生産調整に重点を置いています。複数の対策とほかの注文への影響を比較し、担当者の判断を支援<span class="end14">します。</span></p></details>
+<details><summary>どのような工場が対象ですか？</summary><p>板金、プレス、切削、研磨など、多品種の製品をロット単位で生産し、複数の注文で設備を共有する工場を主な対象と<span class="end14">しています。</span></p></details><details><summary>Excelで管理していても相談でき<span class="end14">ますか？</span></summary><p>はい。現在の管理表でどの項目が使えるか、検証に何が必要かを一緒に整理<span class="end14">します。</span></p></details><details><summary>初回相談で受注データを送る必要はあり<span class="end14">ますか？</span></summary><p>まずは業務の流れをお聞かせください。機密情報の送付はお控えください。実データを使う際は、共有範囲や保管方法、外部サービスの利用有無を事前にご確認<span class="end14">ください。</span></p></details><details><summary>生産管理システムがあっても使え<span class="end14">ますか？</span></summary><p>既存の受注・工程データをどこまで利用できるか確認します。連携方法はシステムごとに検討<span class="end14">します。</span></p></details><details><summary>何を用意すれば検証できますか？</summary><p>代表的な製品の工程順、標準時間、設備の稼働予定、受注残を確認し、過去の納期回答と試算結果を比べ<span class="end14">ます。</span></p></details><details><summary>費用はどのように決まりますか？</summary><p>対象のライン数、データ整備や連携の範囲を伺い、初期費用と利用料をお見積もり<span class="end14">します。</span></p></details></section><section class="closing" id="contact"><div class="wrap"><h2>30分の無料デモで、試算の流れをご紹介します。</h2><div class="row"><a class="btn contact" href="https://docs.google.com/forms/d/e/1FAIpQLScLbG5qD7wTBJntIeyR8NH2iJitugVgDQIYSMOuSAIQ6_lTxw/viewform" target="_blank" rel="noopener">無料デモを相談する　↗</a><a class="under" href="development.html">個別開発を見る　→</a></div></div></section></main><footer><small>© ゆくひ合同会社</small><a href="#top" onclick="window.scrollTo(0,0);return false">ページの先頭へ　↑</a></footer><script src="assets/menu.js"></script><script src="assets/demo.js?v=14"></script></body></html>
